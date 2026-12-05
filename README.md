@@ -59,3 +59,14 @@ git add README.md evidence/github-key-added.jpg
 git commit -m "Document GitHub SSH practice"
 git push origin main
 ```
+
+SSH-адрес `origin` — `git@github.com:sly00hatter/github-ssh-practice.git`. Коммит `7998414` отправлен в ветку `main` без интерактивного ввода. Ниже фактический вывод.
+
+```text
+$ git clone git@github.com:sly00hatter/github-ssh-practice.git
+Cloning into '/tmp/github-ssh-practice.edQuPfqq/github-ssh-practice'...
+
+$ git push origin main
+To github.com:sly00hatter/github-ssh-practice.git
+   63692f5..7998414  main -> main
+```
